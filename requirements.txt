@@ -1,0 +1,6 @@
+spacy==3.8.2
+en-core-web-sm==3.8.0
+scikit-learn==1.5.2
+pandas==2.2.3
+numpy==2.1.2
+flask==3.0.3
